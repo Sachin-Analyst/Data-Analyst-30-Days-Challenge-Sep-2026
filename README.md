@@ -145,9 +145,9 @@ Full breakdown of each day: [Challenges Index](./Challenges%20-%20index.md)
 
 This project is licensed under the MIT License. See the [LICENSE](https://github.com/Sachin-Analyst/Data-Analyst-30-Days-Challenge-Sep-2026/blob/main/LICENSE) file for details.
 
-## Last Updated on October 24, 2026. 
+## Last Updated on December 7, 2026.
 
-What changed in this update: 
-- Added a Recognition section with the Codebasics bootcamp featured poster and the final leaderboard (30 of 30 days, 30-day streak) 
-- Displayed both images side by side at a reduced size so the page stays compact
-- Added the Recognition folder to the Folder Structure table
+What changed in this update:
+- Added a "30 Days, 30 Directions" section, grouping all 30 days into 5 themes with one direction each
+- Added a "See all 30 days" dropdown with the request and my direction for every day, so the page stays compact
+- Added the new section to the Table of Contents

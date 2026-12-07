@@ -10,6 +10,7 @@ Welcome to my Codebasics "Your First 30 Days as a Data Analyst" Challenge projec
 - [Project Description](#project-description)
 - [Folder Structure](#folder-structure)
 - [Key Features](#key-features)
+- [30 Days, 30 Directions](#-30-days-30-directions)
 - [Usage](#usage)
 - [License](#license)
 
@@ -52,6 +53,60 @@ Each day starts with one request landing on my desk at AtliQ Café, usually from
 - *Stakeholder-Ready Verdicts* - a short, clear decision written for the person who actually asked, not a technical audience
 - *Business-First Reasoning* - business question first, tool second, throughout all 30 days
 - *Daily Documentation* - one request, one resolution, one lesson, documented each day
+
+---
+
+## 🧭 30 Days, 30 Directions
+
+Every day, a stakeholder asked a question. Every day ended with a direction, not just a number.
+
+| What I learned | Days | The direction |
+|---|---|---|
+| **1. Ask before you query** | 1, 2, 3, 5, 6, 7 | Clarify what the question really means before opening any tool. |
+| **2. Pick the right number** | 8, 9, 10, 11, 12, 13, 20 | Median over mean, per-day over total, contribution over revenue. |
+| **3. Check before you send** | 4, 14, 15, 16, 17, 18, 19, 21 | Filters, duplicates, joins and blanks: test every number first. |
+| **4. Show less, say more** | 22, 23, 25 | Keep a visual only if someone can act on it. |
+| **5. Deliver like a colleague** | 24, 26, 27, 28, 29, 30 | Bad news privately, conflicts to the manager, close the loop. |
+
+<details>
+<summary><b>See all 30 days</b></summary>
+
+| Day | The request | My direction |
+|---|---|---|
+| 01 | "Send me sales" | Ask whether "sales" means revenue or order volume before opening any tool. |
+| 02 | "Which region is our top performer?" | Revenue, quantity and growth each name a different winner. Agree on the metric first. |
+| 03 | Marketing and Finance disagree on "active customers" | There are three valid definitions. Pick one and write it down. |
+| 04 | "What's our repeat customer rate?" | Only 34% of orders have a loyalty ID. Flag the gap instead of guessing. |
+| 05 | "Are our discounts working?" | Split it into volume, footfall, basket size and profit: separate reports, separate tables. |
+| 06 | Sales dropped 5.6% month over month | Check the calendar for what changed before writing any query. |
+| 07 | "Compare the stores" | The word "invest" means they want one recommendation, not a scoreboard. |
+| 08 | "What's our average bill?" | Send the median (₹205), not the mean (₹285). Bulk orders pull the mean up. |
+| 09 | A store ranks last on total revenue | It traded fewer days. Rank on daily average, not total. |
+| 10 | "How many visitors actually buy?" | Door-sensor counts aren't customers. Define the right numerator and denominator. |
+| 11 | MoM shows −5.6%, YoY shows +22.7% | Both are honest. New store openings explain most of the yearly growth. |
+| 12 | Open a second outlet like Koramangala? | Highest revenue isn't the best store. Check contribution after costs first. |
+| 13 | One number for the investor meeting | Store contribution margin, not revenue. It answers what investors are deciding. |
+| 14 | The same metric mistake, three times | Use a written definition template: name, formula, inclusion/exclusion, source, owner. |
+| 15 | Finance and I are ₹12 lakh apart | Refunded orders were still counted. Check every filter. |
+| 16 | One day's revenue is 3× too high | A repeated data load created duplicate rows. Remove duplicates, then SUM. |
+| 17 | A store disappears from the city report | INNER JOIN dropped unmatched rows. Use LEFT JOIN. |
+| 18 | One join triples the revenue | Sum at line-item level, not order level, when splitting by category. |
+| 19 | The discount column has zeros and blanks | Decide what a blank means before averaging. |
+| 20 | 58% growth at one store | The prior month was shorter. Compare per trading day. |
+| 21 | Numbers leaving my desk | One pre-send checklist: filters, duplicates, blanks, joins, totals. |
+| 22 | Nine categories in a pie chart | Use a sorted bar chart instead. A pie only works with a few slices. |
+| 23 | The board gives me 30 seconds | One slide: the flagged problem plus a comparison, not 14 charts. |
+| 24 | A "winning" campaign actually went flat | Tell the owner privately, with proof, not in the group thread. |
+| 25 | "Can you make the dashboard smaller?" | Keep a visual only if it answers their question AND they can act on it. |
+| 26 | My number is challenged in a meeting | Agree with the true part first; share numbers privately before future meetings. |
+| 27 | Four requests, five days | Take the conflict to my manager to prioritise. Don't decide alone. |
+| 28 | Did my earlier recommendation work? | Close the loop: measure cost and revenue together, weeks later. |
+| 29 | My CV lists the same tools as everyone | Write the decision, not the software: STAR method with real numbers. |
+| 30 | "Where should 5 new outlets go?" | Define "worth", learn from the best stores, price it as a range. Internal data alone can't pick sites. |
+
+</details>
+
+Full breakdown of each day: [Challenges Index](./Challenges%20-%20index.md)
 
 ---
 
